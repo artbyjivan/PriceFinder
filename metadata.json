@@ -1,0 +1,7 @@
+{
+  "name": "PriceFinder",
+  "description": "Find the lowest prices and compare real-time deals across top online shopping apps and retailers worldwide with multi-country selection and live price history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
